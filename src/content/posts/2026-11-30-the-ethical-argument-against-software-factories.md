@@ -48,6 +48,8 @@ I've seen tech bloggers write _"first they came for the coders"_, but I would ar
 
 In each of these industries, there will be leaders saying _"it's unfortunate for those we have to let go, but we must move with the times in order to compete"_. Yet there are companies still proudly retaining human-led services and alluding to it in their marketing. For example, PlusNet's _"good honest broadband from Yorkshire"_ with their UK-based call centres. Or the member-owned Nationwide bank's commitment to face-to-face, human service. This blog post's title is borrowed from their [simple yet powerful mantra](https://ukstories.microsoft.com/features/copilot-not-autopilot-how-nationwide-is-boosting-award-winning-customer-service-with-data-and-ai/) of _"copilot not autopilot"_.
 
+> "Nationwide’s interest in AI is not as a way to reduce headcount, but to help employees “maximise their impact”.
+
 My plea would be for more companies to adopt such a mantra. If we're going to use AI, at least let's make sure we use it in ways that empower and augment humans, not disempower and replace them. And use AI in a measured way, considerate of its effects on the environment and its other externalities, rather than jumping all-in on token-hungry processes like software factories.
 
 ## A better future is possible
