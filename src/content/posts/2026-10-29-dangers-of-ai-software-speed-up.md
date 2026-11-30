@@ -58,7 +58,7 @@ Perhaps it will be possible to keep MTBF (Mean Time Between Failures) and MTTR (
 
 Unfortunately this is always a tough argument to make within any company, versus cold, hard financial drivers. But the more we rely on AI and bake it into all our processes, the more we will be contributing to its [environmental and ethical harms](https://peteroshaughnessy.com/posts/responsible-ai-the-only-way-is-ethics/).
 
-(I don't want to gloss over this, but I'm also not sure what else to say about it in this particular blog post. I would love to help find [more ethical alternatives](https://peteroshaughnessy.com/posts/green-energy-inference-open-weight-llms/)).
+I don't want to gloss over this, but I'm also not sure what else to say about it in this particular blog post. I would love to help find [more ethical alternatives](https://peteroshaughnessy.com/posts/green-energy-inference-open-weight-llms/). **Edit:** I since wrote a new post focused on this: [Copilot not autopilot - ethical arguments against AI software factories](/posts/copilot-not-autopilot-ethical-arguments-against-ai-software-factories/).
 
 ### Contributing to poor mental health for developers
 
