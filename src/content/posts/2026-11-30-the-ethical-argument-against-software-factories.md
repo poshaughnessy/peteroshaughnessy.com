@@ -58,6 +58,12 @@ My plea would be for more companies to adopt such a mantra. If we're going to us
 
 ## A better future is possible
 
-The path we're on at the moment might not be looking too great right now, but if we can temper the race to the bottom with AI, we can still find a better path in time. What if we could slow the creation of data centres until we have enough renewable energy to power them? What if we could adopt LLMs trained on ethically sourced or synthetic data, rather than those built on [brazen theft](https://www.theguardian.com/commentisfree/2025/sep/10/tech-companies-are-stealing-our-books-music-and-films-for-ai-its-brazen-theft-and-must-be-stopped)? What if we could treat human-led processes as a selling point, not as an inefficiency?
+The path we're on at the moment might not be looking too great right now, but if we can temper the race to the bottom with AI, we can still find a better path in time.
 
-We can start by remembering the mantra of _"copilot not autopilot"_ and stop trying to bypass human involvement as much as possible with AI software factories.
+What if we could slow the creation of data centres until we have enough renewable energy to power them?
+
+What if we could adopt LLMs trained on ethically sourced or synthetic data, rather than those built on [brazen theft](https://www.theguardian.com/commentisfree/2025/sep/10/tech-companies-are-stealing-our-books-music-and-films-for-ai-its-brazen-theft-and-must-be-stopped)?
+
+What if we could treat human-led processes as a selling point, not as an inefficiency?
+
+We can start by remembering the mantra of _"copilot not autopilot"_. And rather than trying to automate away human involvement in our software production, we can cherish it as _a sign that we care_.
