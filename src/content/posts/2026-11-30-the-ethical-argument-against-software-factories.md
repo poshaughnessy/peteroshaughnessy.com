@@ -67,3 +67,7 @@ What if we could adopt LLMs trained on ethically sourced or synthetic data, rath
 What if we could treat human-led processes as a selling point, not as an inefficiency?
 
 We can start by remembering the mantra of _"copilot not autopilot"_. And rather than trying to automate away human involvement in our software production, we can cherish it as _a sign that we care_.
+
+--
+
+<p class="caption">Thumbnail image credit: <a href="https://www.flickr.com/photos/pamas/16729520837">“Traditional Loom / Fez / Morocco”</a> by <a href="https://www.flickr.com/photos/pamas/">Esin Üstün</a>, CC BY 2.0</p>
