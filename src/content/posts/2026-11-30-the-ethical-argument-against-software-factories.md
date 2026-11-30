@@ -8,6 +8,10 @@ date: 2026-11-30
 
 Recently I have written two posts - [In defence of the human code review](https://peteroshaughnessy.com/posts/in-defense-of-the-human-code-review) and [Software factories vs human understanding](https://peteroshaughnessy.com/posts/software-factories-vs-human-understanding) - largely about the _safety_ concerns of AI software factories, i.e. "AI-led" software production, with humans reduced to writing prompts and perhaps signing off on the outputs.
 
+> A software factory, in the sense the term is currently being used, is a delivery pipeline where AI agents write, test and ship code with little to no human oversight.
+>
+> &#x2014; [Swapnil Talekar - The Role of Humans in “Software Factories”](https://swapniltalekar.substack.com/p/the-role-of-humans-in-software-factories)
+
 But what if the safety issues become solved, or (I suspect more likely) companies proceed to adopt software factories anyway, despite the risks? Then we have an even bigger question: what kind of society and economy are we actually building here?
 
 Because despite the inevitable march of technological progress, we do have agency around how we adopt new technology, and where we draw our lines.
