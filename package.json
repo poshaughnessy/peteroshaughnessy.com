@@ -42,6 +42,7 @@
   },
   "overrides": {
     "marked": "13.0.1",
-    "lodash": "$lodash"
+    "lodash": "$lodash",
+    "picomatch": "^4.0.7"
   }
 }
