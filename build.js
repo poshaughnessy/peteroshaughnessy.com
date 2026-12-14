@@ -1,6 +1,7 @@
 "use strict";
 
 const fs = require("fs");
+const url = require("url");
 const Handlebars = require("handlebars");
 const Metalsmith = require("metalsmith");
 
@@ -23,6 +24,8 @@ Handlebars.registerPartial(
 const helpers = require("./templates/helpers");
 
 const redirects = require("./redirects.js");
+
+const siteUrl = "https://peteroshaughnessy.com";
 
 function build() {
   console.log("Running Metalsmith build...");
@@ -70,10 +73,19 @@ function build() {
     .use(
       rssFeed({
         collection: "posts",
-        site_url: "https://peteroshaughnessy.com",
+        site_url: siteUrl,
         title: "Peter O'Shaughnessy",
         description: "Front-End Developer",
         limit: 50,
+        preprocess: (item) => {
+          // The collection still holds the original ".md" source path, so the
+          // auto-generated URL points at a ".md" file. Rebuild it from the
+          // permalink (posts/<slug>) computed by @metalsmith/permalinks.
+          if (item.url && /\.md$/.test(item.url) && item.permalink) {
+            item.url = url.resolve(siteUrl, item.permalink);
+          }
+          return item;
+        },
       })
     )
     .destination("./docs")
