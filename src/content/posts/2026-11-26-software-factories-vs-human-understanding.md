@@ -58,15 +58,11 @@ Beware of the genies in the software factory...
 
 So how about the alternative: clinging to our human understanding, even against the growing tidal wave of complexity? This can have its own problems, such as burnout, as I shared in [In defense of the human code review](https://peteroshaughnessy.com/posts/in-defense-of-the-human-code-review/).
 
-However, retaining human understanding doesn't have to mean avoiding AI. It could mean re-channeling it. Instead of putting all our AI tokens into increasing the velocity of software production, what if we put some of it into helping us humans to keep up? Like Alex Grebenyuk writes in [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans):
+People will say it just isn't feasible, but retaining human understanding doesn't have to mean avoiding AI. It could mean re-channeling it. Instead of putting all our AI tokens into increasing the velocity of software production, what if we put some of it into helping us humans to keep up? Like Alex Grebenyuk writes in [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans), "agents can help" by sharing summaries and walkthroughs.
 
-> "Agents can help here too: have one send you a weekly brief with only the important bits, like a new pattern or an API that changed, plus a video walkthrough of what changed in the app."
-
-Understanding doesn't have to mean studying every line of every diff. Like with everything, there can be a balance. But I would argue that we should still read the actual code, if we don't want to deskill ourselves and over-rely on AI.
+Understanding doesn't have to mean studying every line of every diff. Like with everything, there can be a balance. But I would argue that we should still _read the actual code_, if we don't want to deskill ourselves and over-rely on AI.
 
 Despite people saying we needn't ever hand-write another line of code, I would argue we should still practice _writing_ code too. Because, as Christian Ekrem writes: [If you stop writing code, you also get worse at reviewing it](https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it/).
-
-> "Whether it’s muscle memory, technique, physical fitness or problem solving you need to work on to reach your goals, you need to practice."
 
 And as Sheon Han writes in [Goodbye, World: The End of Programmers](https://www.wired.com/story/goodbye-world-the-end-of-programmers/):
 
@@ -74,7 +70,7 @@ And as Sheon Han writes in [Goodbye, World: The End of Programmers](https://www.
 
 Until it's too late, we still have a choice: use AI to automate away more and more of our jobs; diminish more and more of our skills? Or use AI to boost our abilities _and_ our understanding?
 
-The industry at large might be racing towards software factories, but it's still to be determined if they're the best path. It might take months or years for disasters to unfold.
+The industry at large might be racing towards AI-led software factories, but it's still to be determined if they're the best path. It might take months or years for disasters to unfold.
 
 The alternative is to prioritise _careful_ speed, while retaining our understanding. Running alongside the train, not letting the train run away from us.
 
