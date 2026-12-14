@@ -58,7 +58,7 @@ Beware of the genies in the software factory...
 
 So how about the alternative: clinging to our human understanding, even against the growing tidal wave of complexity? This can have its own problems, such as burnout, as I shared in [In defense of the human code review](https://peteroshaughnessy.com/posts/in-defense-of-the-human-code-review/).
 
-People will say it just isn't feasible, but retaining human understanding doesn't have to mean avoiding AI. It could mean re-channeling it. Instead of putting all our AI tokens into increasing the velocity of software production, what if we put some of it into helping us humans to keep up? Like Alex Grebenyuk writes in [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans), "agents can help" by sharing summaries and walkthroughs.
+People will say it just isn't feasible, but retaining human understanding doesn't have to mean avoiding AI. It could mean re-channeling it. Instead of putting all our AI tokens into increasing the velocity of software production, what if we put some of it into helping us humans to keep up? Like Alex Grebenyuk writes in [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans), "agents can help here too" by sharing summaries and walkthroughs.
 
 Understanding doesn't have to mean studying every line of every diff. Like with everything, there can be a balance. But I would argue that we should still _read the actual code_, if we don't want to deskill ourselves and over-rely on AI.
 
