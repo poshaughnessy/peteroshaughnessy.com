@@ -86,7 +86,7 @@ François writes that they experimented with software factories with minimal hum
 
 > "Code ships to production that nobody has ever vouched for, and when an attacker breaks production, the only recourse we have is calling agents for help... and developers feel useless because agents do all the coding."
 
-It sounds like they've come to a similar conclusion to the one I've argued in this post:
+They've since come to a similar conclusion to the one I've argued in this post:
 
 > "Speed sounds great... but since we can get almost infinitely fast by using an army of agents, it doesn’t have any real value anymore. Understanding seems more important, because it’s the way to guarantee that what is shipped is correct."
 
