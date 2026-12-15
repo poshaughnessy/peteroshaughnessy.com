@@ -82,11 +82,11 @@ It might feel slower in the short term. But we might still reach the moon first.
 
 I since read [an interesting post from François Zaninotto on "Clay Map"](https://marmelab.com/blog/2026/12/14/clay-map-a-software-method-where-agents-draft-and-people-shape.html), marmelab's methodology _"to build software with agents, and still understand it."_
 
-François writes that they experimented with software factories with minimal human understanding, but it didn't go so well:
+François writes that they experimented with methods that led to poor levels of human understanding - and it didn't go so well:
 
 > "Code ships to production that nobody has ever vouched for, and when an attacker breaks production, the only recourse we have is calling agents for help... and developers feel useless because agents do all the coding."
 
-They've since come to a similar conclusion to the one I've argued in this post:
+Now they've designed their new methodology to prioritise _understanding over speed_:
 
 > "Speed sounds great... but since we can get almost infinitely fast by using an army of agents, it doesn’t have any real value anymore. Understanding seems more important, because it’s the way to guarantee that what is shipped is correct."
 
