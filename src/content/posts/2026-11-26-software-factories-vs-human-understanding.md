@@ -82,7 +82,7 @@ It might feel slower in the short term. But we might still reach the moon first.
 
 I since read [an interesting post from François Zaninotto on "Clay Map"](https://marmelab.com/blog/2026/12/14/clay-map-a-software-method-where-agents-draft-and-people-shape.html), marmelab's methodology _"to build software with agents, and still understand it."_
 
-François writes that they experimented with software factories with minimal human developer involvement, but it didn't go so well:
+François writes that they experimented with software factories with minimal human understanding, but it didn't go so well:
 
 > "Code ships to production that nobody has ever vouched for, and when an attacker breaks production, the only recourse we have is calling agents for help... and developers feel useless because agents do all the coding."
 
