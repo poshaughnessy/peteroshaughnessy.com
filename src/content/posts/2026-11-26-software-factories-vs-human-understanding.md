@@ -78,6 +78,20 @@ The alternative is to prioritise _careful_ speed, while retaining our understand
 
 It might feel slower in the short term. But we might still reach the moon first.
 
+## Post-Script
+
+I since read [an interesting post from François Zaninotto on "Clay Map"](https://marmelab.com/blog/2026/12/14/clay-map-a-software-method-where-agents-draft-and-people-shape.html), marmelab's methodology _"to build software with agents, and still understand it."_
+
+François writes that they experimented with software factories with minimal human developer involvement, but it didn't go so well:
+
+> "Code ships to production that nobody has ever vouched for, and when an attacker breaks production, the only recourse we have is calling agents for help... and developers feel useless because agents do all the coding."
+
+It sounds like they've come to a similar conclusion to the one I've argued in this post:
+
+> "Speed sounds great... but since we can get almost infinitely fast by using an army of agents, it doesn’t have any real value anymore. Understanding seems more important, because it’s the way to guarantee that what is shipped is correct."
+
+> "Human pace over agent throughput. We think that software development must slow down if we ever want to control the result. Human slowness is not a bug: it’s a feature"
+
 --
 
 <p class="caption">Thumbnail image credit: <a href="https://www.flickr.com/photos/craigcloutier/6312029006">"the garden of forking paths"</a> by <a href="https://www.flickr.com/photos/craigcloutier/">cloudcricket</a>, CC BY-SA 2.0</p>
