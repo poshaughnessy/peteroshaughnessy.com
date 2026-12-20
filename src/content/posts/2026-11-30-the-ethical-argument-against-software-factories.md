@@ -56,7 +56,7 @@ In each of these "AI-exposed" industries, there will be leaders saying _"it's un
 
 > "Nationwide’s interest in AI is not as a way to reduce headcount, but to help employees “maximise their impact”.
 
-My plea would be for more companies to adopt such a mantra. If we're going to use AI, at least let's make sure we use it in ways that empower and augment humans, not disempower and replace them. And use AI in a measured way, considerate of its effects on the environment and its other externalities, rather than jumping all-in on token-hungry processes like software factories.
+My plea would be for more companies considering software factories, to adopt such a mantra. If we're going to use AI, at least let's make sure we use it in ways that empower and augment humans, not disempower and replace them. And use AI in a measured way, considerate of its effects on the environment and its other externalities, rather than jumping all-in on token-hungry processes like software factories.
 
 ## A better future is possible
 
