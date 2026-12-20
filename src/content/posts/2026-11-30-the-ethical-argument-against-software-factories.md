@@ -44,15 +44,15 @@ It's easy to shrug and say _"everyone else is doing it"_, but there's a phrase t
 
 AI is resulting in a huge economic shift. Companies like OpenAI and Anthropic are accumulating wealth and power like we've never seen before. Earlier this year, AI companies [represented 45%](https://finance.yahoo.com/markets/stocks/articles/ai-swallows-wall-street-stocks-094052523.html) of the US stock market S&P 500. The default path we're on is fewer and fewer people accumulating more and more wealth and power.
 
-Are we comfortable to significantly _increase_ our participation in this [widening gap between the haves and have-nots](https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy)? Many might shrug and think it's for governments to take care of safety nets for those worse off. But we don't have universal basic income yet and [where will the money come from](https://www.theguardian.com/business/2025/dec/15/universal-basic-income-ai-andrew-yang), for governments across the world to provide it?
+Are we comfortable to significantly _increase_ our participation in this [widening gap between the haves and have-nots](https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy)?
 
-## "First they came for the coders"?
+## Valuing humans
 
-I recognise that I am biased on this topic, as a software engineer who would rather like to keep a job in software engineering. Why am I not speaking out about how AI is impacting other professions too? In my defence, it's easier to see and talk about what's closest to us. But we shouldn't pretend that these issues are only affecting software engineering.
+I recognise that I am biased on this topic, as a software engineer who would rather like to keep a job in software engineering (and preferably even reading and writing some code). But these issues don't just affect software engineering.
 
-I've seen tech bloggers write _"first they came for the coders"_, but I would argue against the idea that programmers are the first profession to be hit so hard by AI. For example, just look at what's happening to call centre operators and copywriters. A warning that it's quite a graphic and disturbing piece, but if you can stomach it, [this is an eye-opening post](https://www.bloodinthemachine.com/p/i-was-forced-to-use-ai-until-the) about AI's effects on the copywriting industry. These kind of issues are worldwide and it's relatively poorer nations who will suffer more.
+Thankfully, overall employment rates seem to be holding up pretty well. Many "AI exposed" professions are being squeezed though, with junior positions especially hard to come by. And layoffs of roles like software engineers are frequently blamed on AI.
 
-In each of these industries, there will be leaders saying _"it's unfortunate for those we have to let go, but we must move with the times in order to compete"_. It's not the only option though. For an alternative, we can look at companies still proudly retaining human-led services and referring to it in their marketing. For example, PlusNet's _"good honest broadband from Yorkshire"_ with their UK-based call centres. Or the member-owned Nationwide bank's commitment to face-to-face, human service. This blog post's title is borrowed from their [simple yet powerful mantra](https://ukstories.microsoft.com/features/copilot-not-autopilot-how-nationwide-is-boosting-award-winning-customer-service-with-data-and-ai/) of _"copilot not autopilot"_.
+In each of these "AI-exposed" industries, there will be leaders saying _"it's unfortunate for those we have to let go, but we must move with the times in order to compete"_. It's not the only option though. For an alternative, we can look at companies still proudly retaining human-led services and referring to it in their marketing. For example, PlusNet's _"good honest broadband from Yorkshire"_ with their UK-based call centres. Or the member-owned Nationwide bank's commitment to face-to-face, human service. This blog post's title is borrowed from their [simple yet powerful mantra](https://ukstories.microsoft.com/features/copilot-not-autopilot-how-nationwide-is-boosting-award-winning-customer-service-with-data-and-ai/) of _"copilot not autopilot"_.
 
 > "Nationwide’s interest in AI is not as a way to reduce headcount, but to help employees “maximise their impact”.
 
@@ -64,7 +64,7 @@ The path we're on at the moment might not be looking too great right now, but if
 
 What if we could slow the creation of data centres until we have enough renewable energy to power them?
 
-What if we could adopt LLMs trained on ethically sourced or synthetic data, rather than those built on [brazen theft](https://www.theguardian.com/commentisfree/2025/sep/10/tech-companies-are-stealing-our-books-music-and-films-for-ai-its-brazen-theft-and-must-be-stopped)?
+What if we could adopt LLMs trained on ethically sourced or synthetic data, rather than those built on ["brazen theft"](https://www.theguardian.com/commentisfree/2025/sep/10/tech-companies-are-stealing-our-books-music-and-films-for-ai-its-brazen-theft-and-must-be-stopped)?
 
 What if we could treat human-led processes as a selling point, not as an inefficiency?
 
