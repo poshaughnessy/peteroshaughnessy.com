@@ -32,7 +32,7 @@ Or to look at it the other way around: it will be hard to convincingly argue _"w
 
 The more we become reliant on AI as a critical part of our processes, the harder it will be to turn a blind eye to our pariticipation in the business model of AI and its externalities.
 
-Do we really want to replace human-led software development with an industry that is spinning up coal-powered data centres at an alarming rate? The carbon emissions of the biggest US data centres [already rival entire countries](https://www.nytimes.com/interactive/2026/11/16/climate/ai-data-center-pollution-carbon-emissions.html) and data centres are [set to create 70% more carbon emissions](https://www.theguardian.com/world/2026/nov/19/datacentres-to-create-70-more-carbon-emissions-by-2030-iea-report-warns) by 2030.
+Do we really want to replace human-led software development with an industry that is spinning up coal and gas-powered data centres at an alarming rate? The carbon emissions of the biggest US data centres [already rival entire countries](https://www.nytimes.com/interactive/2026/11/16/climate/ai-data-center-pollution-carbon-emissions.html) and data centres are [set to create 70% more carbon emissions](https://www.theguardian.com/world/2026/nov/19/datacentres-to-create-70-more-carbon-emissions-by-2030-iea-report-warns) by 2030.
 
 There's also [the "colossal" water use](https://www.nature.com/articles/d41586-026-04017-8) of AI data centres and the AI supply chain, which the UN chief [has warned](https://www.aa.com.tr/en/greenline/climate-change/un-chief-warns-ai-data-centers-are-adding-pressure-to-global-water-crisis/1832524) is adding pressure to the global water crisis.
 
