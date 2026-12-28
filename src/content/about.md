@@ -14,7 +14,7 @@ I have an interest in tech ethics. At the organisation where I work, I created a
 
 In 2025, I became concerned about [the race to "Artificial General Intelligence"](https://www.theguardian.com/technology/ng-interactive/2025/dec/01/its-going-much-too-fast-the-inside-story-of-the-race-to-create-the-ultimate-ai) and I started to focus a lot on AI ethics and safety, to try to identify positive actions which might help.
 
-Outside of technology, I bought myself a piano for my 40th birthday and taught myself how to play some pieces that I really love. I've started putting [recordings of them here on YouTube](https://www.youtube.com/@PeterOShaughnessy/search?query=piano) if you're interested.
+Outside of technology, I bought myself a digital piano for my 40th birthday and taught myself how to play some pieces that I love.
 
 If you would like to get in touch, please send me a message on
 [Mastodon](https://toot.cafe/@peter) or [send me an email](mailto:peteroshaughnessy+website@protonmail.com).
