@@ -42,16 +42,16 @@ module.exports = {
   "/post/119666068949/combining-react-and-webgl":
     "/posts/combining-react-and-webgl",
   "/post/132872598569/solving-big-data-for-humans":
-    "/posts/solving-big-data-for-humans",
+    "/posts/how-immersive-computing-can-help-solve-our-big-data-explosion",
   "/post/132897105349/robots-virtual-reality-and-the-internet-of":
     "/posts/robots-vr-iot-cant-believe-its-javascript",
   "/posts/reawakening-to-the-threat-of-ai":
-    "/posts/ai-trajectory-ethics-and-safety",
-  "/posts/waking-up-to-the-threat-of-ai":
-    "/posts/ai-trajectory-ethics-and-safety",
+    "/posts/responsible-ai-the-only-way-is-ethics",
+  "/posts/waking-up-to_the-threat-of-ai":
+    "/posts/responsible-ai-the-only-way-is-ethics",
   "/pages/portfolio": "/projects",
   "/portfolio": "/projects",
   "/pages/talks": "/talks",
   "/posts/removing-the-ai-code-review-bottleneck-worries-me":
-    "/posts/the-dangers-of-trying-to-remove-the-ai-code-review-bottleneck",
+    "/posts/in-defense-of-the-human-code-review",
 };
