@@ -10,7 +10,7 @@ I've recently learned the hard way how to record my digital piano. I'd like to s
 
 I personally use Linux Mint, although most of this should be transferrable to any other operating system. I'll explain why I started by recording the audio through the headphone jack, using an Audiobox GO audio interface - and switched to recording MIDI through the USB port.
 
-But first, I'll jump straight to what my current setup is and how it sounds, in case you want the _tl;dr_!
+But first, I'll jump straight to what my current setup is, in case you want the _tl;dr_!
 
 ## My working setup (MIDI)
 
