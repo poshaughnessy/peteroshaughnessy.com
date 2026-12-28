@@ -69,7 +69,11 @@ function build() {
         partialExtension: ".hbs",
       })
     )
-    .use(redirect(redirects))
+    .use(
+      redirect({
+        redirections: redirects,
+      })
+    )
     .use(
       rssFeed({
         collection: "posts",
